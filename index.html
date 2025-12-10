@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Homes Delight — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* HERO BUTTONS WHITE */
+    .hero-actions .btn {
+      background: rgba(255, 255, 255, 0.85);
+      color: #111;
+      font-weight: 700;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .hero-actions .btn:hover {
+      background: #fff;
+      transform: translateY(-4px);
+    }
+
+    /* HERO SLIDER FADE */
+    .hero {
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      transition: background-image 1s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Homes <span>Delight</span></a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="residential.html">Residential</a>
+        <button class="btn cta" id="openQuote">Get Quote</button>
+      </nav>
+
+      <button class="mobile-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 class="reveal">Complete Interior<br/>Design & Execution</h1>
+        <p class="sub reveal delay">Residential & Commercial | Bangalore-Based Experts</p>
+        <div class="hero-actions reveal delay2">
+          <a class="btn primary" href="#contact">Get Quote</a>
+          <a class="btn ghost" href="services.html">Services</a>
+        </div>
+      </div>
+
+      <div class="hero-stats reveal delay3">
+        <div class="stat">
+          <div class="num" data-target="12">0</div>
+          <div class="label">Years</div>
+        </div>
+        <div class="stat">
+          <div class="num" data-target="350">0</div>
+          <div class="label">Projects</div>
+        </div>
+        <div class="stat">
+          <div class="num" data-target="98">0</div>
+          <div class="label">Client %</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Comprehensive Interior Design Services</h2>
+      <p class="section-sub reveal delay">Fall in love with your space all over again.</p>
+
+      <div class="cards reveal-group">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60" alt="Residential">
+          <div class="card-body">
+            <h3>Residential Interiors</h3>
+            <p>Designing homes that reflect you — kitchen, bedroom, living & more.</p>
+            <a class="link" href="residential.html">Know More →</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=60" alt="Commercial">
+          <div class="card-body">
+            <h3>Commercial Interiors</h3>
+            <p>Office, retail & hospitality spaces that work as hard as you do.</p>
+            <a class="link" href="services.html">Know More →</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=800&q=60" alt="Turnkey">
+          <div class="card-body">
+            <h3>Turnkey Solutions</h3>
+            <p>From concept to final finish — we manage design, sourcing & execution.</p>
+            <a class="link" href="services.html">Know More →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section soft">
+    <div class="container">
+      <h2 class="section-title reveal">Why Choose Homes Delight?</h2>
+      <div class="features reveal-group">
+        <div class="feature reveal">One Stop Solution</div>
+        <div class="feature reveal">Expert Designers</div>
+        <div class="feature reveal">Personalized Designs</div>
+        <div class="feature reveal">On Time Delivery</div>
+        <div class="feature reveal">Eco Conscious Options</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">What Our Clients Say</h2>
+      <div class="testimonials reveal-group">
+        <blockquote class="testimonial reveal">
+          “The Homes Delight team turned our apartment into a home we truly love.” <cite>— Mr. Saurabh</cite>
+        </blockquote>
+        <blockquote class="testimonial reveal">
+          “Luxurious yet warm — exceeded expectations.” <cite>— Mr. MG</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="section contact reveal">
+    <div class="container">
+      <h2 class="section-title">Request a Quote</h2>
+      <form id="quoteForm" class="quote-form">
+        <input name="name" placeholder="Full name" required />
+        <input name="email" type="email" placeholder="Email" required />
+        <input name="phone" placeholder="Phone" required />
+        <textarea name="message" placeholder="Project details"></textarea>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send Request</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Homes Delight</div>
+      <div>Follow: <a href="#" class="link">Instagram</a> • <a href="#" class="link">Facebook</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // HERO IMAGE SLIDER WITH FADE
+    const hero = document.getElementById('hero');
+    if (hero) {
+      const images = [
+        'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80',
+        'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1600&q=80',
+        'https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=1600&q=80'
+      ];
+      let index = 0;
+
+      function slideHero() {
+        hero.style.opacity = 0;
+        setTimeout(() => {
+          hero.style.backgroundImage = `url('${images[index]}')`;
+          hero.style.opacity = 1;
+          index = (index + 1) % images.length;
+        }, 600);
+      }
+
+      slideHero(); // initial
+      setInterval(slideHero, 5000);
+    }
+  </script>
+</body>
+</html>
